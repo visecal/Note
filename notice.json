@@ -1,6 +1,6 @@
 {
-  "version": "gemini-web-ai-studio-2026-12-13-1",
+  "version": "gemini-web-ai-studio-2026-12-13-2",
   "enabled": true,
   "title": "CẦN ĐỌC KỸ!!!!",
-  "body": "- Gemini Web đã cập nhật: Chọn Guest mode để sử dụng không giới hạn mà không cần account, account cần thêm tài khoản trong cài đặt nếu cần dịch chính xác hoặc dùng model nâng cao!\n\n- AI Studio đã làm lại siêu nhẹ"
+  "body": "- Gemini Web đã cập nhật: Chọn Guest mode để sử dụng không giới hạn mà không cần account, account cần thêm tài khoản trong cài đặt nếu cần dịch chính xác hoặc dùng model nâng cao!\n\n- AI Studio đã làm lại siêu nhẹ. Một số model đời 4 như Gemini Neon 4 và Carbon yêu cầu tài khoản Gemini Pro hoặc Ultra. Nếu không có một trong hai gói này, bạn chỉ có thể dùng Hydrogen hoặc các model đời 3 thấp hơn.\n\nKhuyên dùng Gemini Hydrogen hoặc Gemini 3.8 Flash với mức Thinking High."
 }
